@@ -2,7 +2,7 @@ Welcome to the LighthouseMediaProject wiki!
 
 This is our full page about UX design.
 
-![Full UI](ui_full.png)
+![Full UI](https://github.com/CMadrigal97/LighthouseMediaProject/blob/main/UI%20Images/ui_full.PNG)
 
 
 
