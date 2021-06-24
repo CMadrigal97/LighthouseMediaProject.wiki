@@ -1,3 +1,7 @@
+Through all of this week’s articles and videos I can see the overarching theme of privacy concerns clearly. I found Keren Elazari’s talk about how hackers act as an immune system to the internet particularly interesting because it is a viewpoint that is not typically shared by others. The typical viewpoint is that hackers are sort of like the Big Bad Wolves of the internet where they only have nefarious motives, but Elazari shows and talks about how hackers are beneficial. Hackers are beneficial in the way that they help to maintain security standards when it comes to user/consumer information since sometimes business may either not realize risks or even ignoring the risks. Hackers force them to face this reality and help them to consistently increase the rigor of their standards and security by exposing these risks. Without hackers, companies and businesses can become complacent with where they are at, and, as we’ve talked about in our InfoSec class, InfoSec is not always the top priority of a company since it is not revenue generating for a company. By making it a necessity to keep up on security, businesses are held more responsible for how they are keeping and protecting their data. 
+Within my company, there are and have been some concerns
+
+
 Welcome to the LighthouseMediaProject wiki!
 
 This is our full page about UX design.
