@@ -86,6 +86,7 @@ Assault
 
 
 The second part is we match our wordbank with text input. Use ebooklib python library to read the digital book and pandas to read word bank. Then match the context with word bank’s trigger word with the re python library. Will conduct qualitative interviews and input more accurate words into word banks.
+
 UI/UX Design:
 Refer to our GitHub Wiki for a full walkthrough: https://github.com/CMadrigal97/LighthouseMediaProject/wiki/UX-UI-Walkthrough
 As for the UX part, we think that the user's experience is our ultimate goal, so we want to simplify unnecessary icons as much as possible, and each path can lead to our setting page to provide humanized services. As an app, we can provide a variety of registration methods and use a variety of code to improve the security of registration. At each step, there is an option to go back to the previous step to prevent mistakes. There are search buttons on the book page, more book page and home page to find the books of interest at any time which are intuitive to the user since they will be used to such functionality in apps, and in the case that extensive search is unable to achieve, the add book page can achieve accurate search. In the book page, you will be reminded about the chapter of trigger, and you can choose to spend coins to remove these chapters, or you can buy the whole book. In the profile page, you can make personalized changes to your triggers through your own customization and as a part of a predefined list. This will help the user to intuitively know what to do.
